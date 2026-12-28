@@ -33,7 +33,7 @@ A lightweight Point of Sale (POS) app for small shops, stalls, and
 micro businesses. Runs offline on Android — no ads, no subscription,
 no computer needed.
 
-## ✨ Features
+##  Features
 - Fast checkout: total & change calculated automatically
 - Manage products, selling price, and stock
 - Transaction history & daily sales report
@@ -43,7 +43,7 @@ no computer needed.
 - 100% offline, data stored locally on your device
 - Multi-language (ID / EN)
 
-## 📦 Build Info
+##  Build Info
 | Item | Value |
 |---|---|
 | Package | `com.fdl.kasirwarungku` |
