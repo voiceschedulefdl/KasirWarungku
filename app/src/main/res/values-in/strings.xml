@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <!-- === WELCOME SCREEN === -->
+    <string name="app_logo">Logo Aplikasi</string>
+    <string name="welcome_title">Selamat Datang!</string>
+    <string name="welcome_subtitle">Silakan atur nama toko dan nomor Anda terlebih dahulu</string>
+    <string name="welcome_description">Kelola penjualan, stok barang, kasbon, dan laporan keuangan dengan mudah. Cocok untuk warung, toko kecil, dan UMKM.</string>
+    <string name="shop_name_label">Nama Toko:</string>
+    <string name="shop_name_placeholder">Contoh: Warung Berkah</string>
+    <string name="shop_phone_label">Nomor WhatsApp Toko:</string>
+    <string name="shop_phone_placeholder">Contoh: 081234567890</string>
+    <string name="save_and_enter">SIMPAN &amp; MASUK</string>
+    <string name="shop_name_required">Nama toko tidak boleh kosong!</string>
+    <string name="hello_warrior">Halo, Pemilik Usaha! 💪</string>
+    <string name="ready_to_serve">Siap melayani pelanggan hari ini?</string>
+    <string name="enter_cashier">Masuk Menu Kasir</string>
+    <string name="guide_help">Panduan &amp; Bantuan</string>
+    <string name="designed_by">Dirancang &amp; Dikembangkan oleh</string>
+    <string name="developer_name">CraftClarity Studio</string>
+    <string name="developer_email">voiceschedule.fdl@gmail.com</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="demo_reset_title">⚙️ Menu Demo &amp; Reset</string>
+    <string name="demo_reset_desc">Gunakan tombol di bawah untuk mengembalikan status lisensi menjadi terkunci.</string>
+    <string name="reset_license">🔄 Reset Lisensi (Mode Demo)</string>
+    <string name="license_reset">Lisensi direset!</string>
+    <string name="close">Tutup</string>
+    <!-- === SHOP HEADER & LICENSE === -->
+    <string name="default_shop_name">Warung Saya</string>
+    <string name="printer_ready">Printer siap</string>
+    <string name="printer_not_connected">Printer belum terhubung</string>
+
+    <string name="license_check">Cek Lisensi</string>
+    <string name="license_status_title">Status Lisensi</string>
+    <string name="license_read_error">Tidak dapat membaca status lisensi saat ini.</string>
+
+    <string name="license_lifetime_badge">Lifetime</string>
+    <string name="license_lifetime_title">Lisensi Aktif: Lifetime</string>
+    <string name="license_lifetime_desc">Berlaku selamanya tanpa batas waktu.</string>
+
+    <string name="license_active_badge">Aktif</string>
+    <string name="license_active_title">Lisensi Aktif</string>
+    <string name="license_active_desc_missing_expiry">Status aktif tersimpan (detail masa berlaku belum tercatat).</string>
+
+    <string name="license_plan_1m_short">1B</string>
+    <string name="license_plan_6m_short">6M</string>
+    <string name="license_plan_1y_short">1Y</string>
+    <string name="license_plan_active_short">Aktif</string>
+
+    <string name="license_plan_1m">1 Bulan</string>
+    <string name="license_plan_6m">6 Bulan</string>
+    <string name="license_plan_1y">1 Tahun</string>
+    <string name="license_plan_active">Paket Aktif</string>
+
+    <string name="license_badge_today">%1$s • Hari ini</string>
+    <string name="license_badge_days">%1$s • %2$d hr</string>
+    <string name="license_active_detail">Sisa %1$d hari • Berakhir s/d %2$s</string>
+
+    <string name="trial_badge">Trial • %1$d hr</string>
+    <string name="trial_title">Masa Percobaan (Trial)</string>
+    <string name="trial_desc">Sisa %1$d hari. Aktivasi sebelum habis agar tetap jalan.</string>
+
+    <string name="activation_required_badge">Perlu Aktivasi</string>
+    <string name="activation_expired_title">Masa Aktif Habis</string>
+    <string name="activation_expired_desc">Silakan masukkan PIN aktivasi untuk melanjutkan.</string>
+
+    <string name="device_id_format">ID Perangkat: %1$s</string>
+    <string name="admin_wa_format">Admin WA: %1$s</string>
+    <string name="enter_activation_pin_hint">Contoh: 1B-XXXXXX</string>
+    <string name="pin_empty_error">PIN tidak boleh kosong</string>
+    <string name="pin_invalid_or_used">PIN tidak cocok atau sudah pernah dipakai</string>
+    <string name="activation_success">Aktivasi berhasil!</string>
+    <string name="activate_now_short">Aktifkan Sekarang</string>
+
+    <string name="send_wa_admin">Kirim WA Admin</string>
+    <string name="copy_id">Salin ID</string>
+    <string name="device_id_copied">ID Perangkat disalin</string>
+    <string name="wa_not_installed_with_id">ID disalin (%1$s). WhatsApp tidak tersedia.</string>
+    <string name="wa_activation_message">Halo Admin, saya mau aktivasi / perpanjang KasirWarungku.\n\nNama Toko: %1$s\nID Perangkat: %2$s\nStatus Saat Ini: %3$s</string>
+
+        <!-- === APP INFO === -->
+    <string name="app_name">Kasir Warungku</string>
+    <string name="app_title">Kelola Stok Barang</string>
+    
+    <!-- === BARANG SCREEN === -->
+    <string name="search_hint">Cari barang...</string>
+    <string name="no_items">Belum ada barang</string>
+    <string name="try_other_keyword">Coba kata kunci lain</string>
+    <string name="name">Nama</string>
+    <string name="capital">Modal</string>
+    <string name="sell">Jual</string>
+    <string name="stock">Stok</string>
+    <string name="add_item">Tambah Barang</string>
+    <string name="edit_item">Edit Barang</string>
+    <string name="save">Simpan</string>
+    <string name="update">Update</string>
+    <string name="cancel">Batal</string>
+    <string name="all_fields_required">Semua field wajib diisi!</string>
+    <string name="item_added_success">Barang berhasil ditambahkan!</string>
+    <string name="item_updated_success">Barang berhasil diupdate!</string>
+    <string name="item_deleted">Barang dihapus</string>
+    
+    <!-- === LABEL HARGA (CURRENCY) === -->
+    <string name="capital_label">Modal</string>
+    <string name="sell_label">Jual</string>
+    <string name="stock_label">Stok</string>
+    <string name="total_label">Total</string>
+    <string name="change_label">Kembalian</string>
+    <string name="cash_received_label">Uang Diterima</string>
+    <string name="remaining_label">Sisa</string>
+    <string name="paid_label">Lunas</string>
+    <string name="unpaid_label">Belum Lunas</string>
+    
+    <!-- === IMPORT DATA === -->
+    <string name="import_data">Import Data</string>
+    <string name="import_preview_title">Preview Import</string>
+    <string name="import_paste_hint">Paste data (Nama, Modal, Jual, Stok)</string>
+    <string name="process_data">Proses Data</string>
+    <string name="remove_unwanted_items">Hapus item yang tidak jadi diimport:</string>
+    <string name="import_x_items">Import</string>
+    <string name="new_item">Barang Baru</string>
+    <string name="update_replace_stock">Update (Replace Stok)</string>
+    <string name="import_format_error">Format salah atau data kosong</string>
+    <string name="import_success_msg">✅ Import berhasil: %1$d item</string>
+    <string name="import_warning_msg">Warning (Modal&gt;Jual): %1$d</string>
+    
+    <!-- === ADMIN & LICENSE === -->
+    <string name="wrong_pin">PIN Salah!</string>
+    <string name="setup_reset">Setup direset!</string>
+    <string name="factory_reset">Data dihapus &amp; backup ditawarkan!</string>
+    <string name="license_activated">Lisensi Aktif!</string>
+    <string name="license_deactivated">Lisensi Nonaktif!</string>
+    <string name="admin_access">🔒 Akses Administrator</string>
+    <string name="enter_pin">Masukkan PIN Admin:</string>
+    <string name="pin">PIN</string>
+    <string name="login">Masuk</string>
+    <string name="admin_panel">Panel Admin</string>
+    <string name="choose_action">Pilih aksi:</string>
+    <string name="reset_welcome">🔄 Reset Welcome Screen</string>
+    <string name="factory_reset_data">🗑️ Reset Data Pabrik</string>
+    <string name="toggle_license">Toggle Lisensi</string>
+    <string name="add">Tambah</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    
+    <!-- === KASBON SCREEN === -->
+    <string name="kasbon_list">Daftar Kasbon / Hutang</string>
+    <string name="total_unpaid">Total Belum Dibayar</string>
+    <string name="add_new_kasbon">+ Tambah Kasbon Baru</string>
+    <string name="no_kasbon_records">Belum ada catatan kasbon.</string>
+    <string name="paid">LUNAS</string>
+    <string name="unpaid">BELUM LUNAS</string>
+    <string name="number">Nomor</string>
+    <string name="total">Total</string>
+    <string name="remaining">Sisa</string>
+    <string name="description">Keterangan</string>
+    <string name="date">Tanggal</string>
+    <string name="time">Jam</string>
+    <string name="share_wa">Share WA</string>
+    <string name="pay_off">✓ Lunasi</string>
+    <string name="add_new_kasbon_dialog">Tambah Kasbon Baru</string>
+    <string name="buyer_name">Nama Pembeli</string>
+    <string name="buyer_phone">Nomor HP Pembeli (opsional)</string>
+    <string name="kasbon_search_hint">Cari kasbon...</string>
+    <string name="bon_amount">Jumlah Bon (Rp)</string>
+    <string name="kasbon_payment_reminder">PENGINGAT PEMBAYARAN</string>
+    <string name="kasbon_detail">Berikut detail kasbon Anda:</string>
+    <string name="kasbon_please_pay">Mohon segera diselesaikan pembayarannya ya.</string>
+    <string name="kasbon_thank_you">Terima kasih!</string>
+    <string name="kasbon_contact">Hubungi</string>
+
+    <string name="kasbon_name_total_required">Nama dan Total wajib diisi!</string>
+    <string name="kasbon_total_must_be_positive">Total harus lebih dari 0!</string>
+    <string name="kasbon_add_success">Kasbon berhasil ditambahkan!</string>
+    <string name="kasbon_update_success">Kasbon berhasil diupdate!</string>
+    <string name="kasbon_lunas_success">Kasbon berhasil dilunasi!</string>
+    <string name="kasbon_delete_success">Kasbon dihapus!</string>
+    <string name="kasbon_failed">Gagal</string>
+    <string name="edit_kasbon">Edit Kasbon</string>
+    
+    <!-- === LAPORAN SCREEN === -->
+    <string name="laporan_penjualan">Laporan Penjualan</string>
+    <string name="export">Export</string>
+    <string name="semua">Semua</string>
+    <string name="hari_ini">Hari Ini</string>
+    <string name="bulan_ini">Bulan Ini</string>
+    <string name="total_pendapatan">Total Pendapatan</string>
+    <string name="total_transaksi">Total Transaksi</string>
+    <string name="produk_terlaris">Produk Terlaris</string>
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="belum_ada_transaksi">Belum ada transaksi pada periode ini.</string>
+    
+    <!-- === BELANJA SCREEN === -->
+    <string name="rencana_belanja">Rencana Belanja (Kulaan)</string>
+    <string name="barang_stok_menipis">Barang Stok Menipis</string>
+    <string name="tambah_barang">Tambah Barang Kulaan</string>
+    <string name="edit_barang">Edit Barang</string>
+    <string name="nama_barang">Nama Barang</string>
+    <string name="jumlah_porsi">Jumlah/Porsi</string>
+    <string name="masukkan">➕ Masukkan</string>
+    <string name="daftar_belanjaan">Daftar Belanjaan</string>
+    <string name="belum_ada_barang">Belum ada barang dalam daftar belanja.</string>
+    <string name="kirim_wa">Kirim WA</string>
+    <string name="batal">Batal</string>
+    <string name="item">item</string>
+    <string name="pilih_aksi">Pilih aksi:</string>
+    <string name="belanja_fields_required">Nama dan Jumlah wajib diisi!</string>
+    <string name="belanja_added_success">Barang ditambahkan ke daftar belanja!</string>
+    <string name="belanja_empty_share">Daftar belanja kosong!</string>
+    <string name="belanja_auto_added">ditambahkan otomatis dari stok menipis</string>
+    <string name="belanja_deleted">Barang dihapus dari daftar</string>
+    <string name="belanja_need_restock">barang perlu restock</string>
+    <string name="belanja_add_all">Tambahkan Semua</string>
+    
+    <!-- === KASIR TAB === -->
+    <string name="cashier_item_name">Nama Barang</string>
+    <string name="cashier_sell_price">Harga Jual</string>
+    <string name="cashier_quantity">Jumlah:</string>
+    <string name="cashier_add_to_receipt">Tambah ke Struk</string>
+    <string name="cashier_empty_receipt">Belum ada barang di struk</string>
+    <string name="cashier_total">Total:</string>
+    <string name="cashier_cash_received">Uang Diterima</string>
+    <string name="cashier_quick_10k">10rb</string>
+    <string name="cashier_quick_20k">20rb</string>
+    <string name="cashier_quick_50k">50rb</string>
+    <string name="cashier_quick_100k">100rb</string>
+    <string name="cashier_print">Cetak</string>
+    <string name="cashier_pay">Bayar</string>
+    <string name="cashier_empty_receipt_error">Struk kosong!</string>
+    <string name="cashier_empty_cart_error">Keranjang kosong!</string>
+    <string name="cashier_insufficient_cash">Uang kurang!</string>
+    <string name="cashier_select_printer">Pilih Printer Bluetooth</string>
+    <string name="cashier_no_paired_devices">Tidak ada perangkat yang dipairing.</string>
+    <string name="cashier_connected">Terhubung: %1$s</string>
+    <string name="cashier_connect_failed">Gagal connect</string>
+    <string name="cashier_disconnected">Disconnected</string>
+    <string name="cashier_welcome">* SELAMAT DATANG *</string>
+    <string name="cashier_happy_shopping">SELAMAT BERBELANJA</string>
+    <string name="cashier_receipt_total">Total Belanja</string>
+    <string name="cashier_receipt_cash">Uang Bayar</string>
+    <string name="cashier_receipt_change">Kembalian</string>
+    <string name="cashier_thank_you">* TERIMA KASIH *</string>
+    <string name="cashier_visit_again">Jangan Lupa Belanja Lagi Ya!</string>
+    <string name="cashier_yes_print">Ya, Cetak</string>
+    <string name="cashier_cancel">Batal</string>
+    <string name="cashier_update_price_title">Update Harga Barang?</string>
+    <string name="cashier_new_prices_found">Ada %1$d barang dengan harga baru:</string>
+    <string name="cashier_update_price_prompt">Apakah ingin mengupdate harga di database?</string>
+    <string name="cashier_yes_update">Ya, Update</string>
+    <string name="cashier_no">Tidak</string>
+    <string name="cashier_transaction_success">Transaksi Berhasil!</string>
+    <string name="cashier_transaction_price_updated">Transaksi &amp; Harga Berhasil Diupdate!</string>
+    <string name="cashier_name_required">Nama barang wajib diisi!</string>
+    <string name="cashier_price_invalid">Harga jual harus lebih dari 0!</string>
+    <string name="cashier_printer_auto_connected">Printer terhubung otomatis!</string>
+    
+    <!-- === HEADER & BANNER === -->
+    <string name="today_label">Hari Ini</string>
+    <string name="low_stock_title">⚠️ Stok Menipis</string>
+    <string name="low_stock_message">%1$d barang perlu restock</string>
+    <string name="today_sales_title">💰 Penjualan Hari Ini</string>
+    <string name="today_sales_message">Rp %1$s (%2$d transaksi)</string>
+    <string name="total_debt_title">📒 Total Hutang</string>
+    <string name="total_debt_message">Rp %1$s (%2$d kasbon)</string>
+    <string name="shopping_list_title">📝 Daftar Belanja</string>
+    <string name="shopping_list_message">%1$d item perlu dibeli</string>
+    <string name="no_low_stock">✅ Semua barang tersedia</string>
+    <string name="no_transactions">Belum ada transaksi hari ini</string>
+    <string name="no_debt">✅ Tidak ada hutang</string>
+    <string name="no_shopping_list">✅ Daftar belanja kosong</string>
+    
+    <!-- === AKTIVASI SCREEN === -->
+    <string name="premium_locked_title">🔒 Fitur Premium Terkunci</string>
+    <string name="premium_locked_message">Halaman Kasbon, Laporan, dan Rencana Belanja memerlukan aktivasi lisensi untuk toko: %1$s</string>
+    <string name="device_id_label">ID Perangkat Anda:</string>
+    <string name="enter_activation_pin">Masukkan PIN Aktivasi</string>
+    <string name="activate_now">Aktivasi Sekarang</string>
+    <string name="request_pin">💬 Minta PIN via WhatsApp</string>
+    <string name="pin_incorrect">PIN Salah! Masukkan PIN yang benar.</string>
+    <string name="trial_active_message">⏳ Masa uji coba: %1$d hari lagi</string>
+    <string name="trial_expired_message">⚠️ Masa uji coba telah berakhir. Silakan aktivasi.</string>
+    <string name="copied_to_clipboard">ID Perangkat disalin ke clipboard!</string>
+    
+    <!-- === BOTTOM NAVIGATION === -->
+    <string name="nav_kasir">Kasir</string>
+    <string name="nav_barang">Barang</string>
+    <string name="nav_kasbon">KasBon</string>
+    <string name="nav_laporan">Laporan</string>
+    <string name="nav_belanja">Belanja</string>
+    
+    <!-- === PERMISSION DIALOG === -->
+    <string name="permission_location_title">Izin Diperlukan</string>
+    <string name="permission_location_message">Aplikasi membutuhkan izin lokasi untuk:\n\n🖨️ Mendeteksi printer Bluetooth (cetak struk)\n📡 Mencari perangkat di sekitar\n\nKami TIDAK melacak atau menyimpan lokasi Anda. Izin ini hanya untuk fitur cetak struk.</string>
+    <string name="permission_allow">Mengerti, Izinkan</string>
+    <string name="permission_later">Nanti Saja</string>
+    <string name="permission_warning">Fitur cetak struk mungkin tidak berfungsi tanpa izin ini</string>
+            <!-- === BOTTOM NAVIGATION TABS === -->
+    <string name="tab_cashier">Kasir</string>
+    <string name="tab_items">Barang</string>
+    <string name="tab_debt">Kasbon</string>
+    <string name="tab_reports">Laporan</string>
+    <string name="tab_shopping">Belanja</string>
+        
+        <string name="yes_print">Ya, Cetak</string>
+     <string name="save_as_debt">Kasbon</string>
+        
+        <string name="dp_optional">DP / Uang Muka (opsional)</string>
+<string name="remaining_amount">Sisa: %1$s</string>
+<string name="customer_name_required">Nama pelanggan wajib diisi</string>
+
+        <!-- res/values-in/strings.xml -->
+<string name="debt_saved_toast">Kasbon tersimpan</string>
+<string name="debt_dialog_title">Simpan sebagai Kasbon</string>
+<string name="customer_name_label">Nama Pelanggan</string>
+        
+            <string name="wa_receipt_total">Total</string>
+    <string name="wa_receipt_paid">Bayar</string>
+    <string name="wa_receipt_change">Kembali</string>
+    <string name="wa_receipt_thanks">Terima kasih atas kunjungan Anda!</string>
+        
+            <string name="belanja_low_stock_qty">Remaining: %1$d (Restock needed)</string>
+    <string name="belanja_all_low_stock_exists">All low-stock items are already in the list</string>
+    <string name="belanja_error_format">Error: %1$s</string>
+    <string name="belanja_wa_shop_origin">Shop</string>
+    <string name="belanja_wa_phone">WA</string>
+    <string name="belanja_wa_item_list">Items</string>
+    <string name="belanja_wa_closing">Please prepare them, thank you!</string>
+    <string name="belanja_wa_not_installed">WhatsApp is not installed</string>
+    <string name="belanja_qty_label">Qty: %1$s</string>
+    <string name="belanja_saved_numbers">Saved numbers:</string>
+    <string name="belanja_open_wa_pick_contact">Open WhatsApp (Choose Contact)</string>
+    <string name="belanja_share_other_app">Share to Other Apps</string>
+<string name="report_period_label">Periode</string>
+<string name="report_detail_label">Detail</string>
+        <string name="printer_print_success">Berhasil cetak!</string>
+
+
+</resources>

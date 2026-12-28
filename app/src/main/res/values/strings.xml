@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="press_back_again">Tekan sekali lagi untuk keluar</string>
+
+        <!-- === WELCOME SCREEN === -->
+    <string name="app_logo">App Logo</string>
+    <string name="welcome_title">Welcome!</string>
+    <string name="welcome_subtitle">Please set up your shop name and number first</string>
+    <string name="welcome_description">Manage sales, inventory, debt, and financial reports easily. Perfect for small shops, kiosks, and MSMEs.</string>
+    <string name="shop_name_label">Shop Name:</string>
+    <string name="shop_name_placeholder">e.g., Berkah Store</string>
+    <string name="shop_phone_label">Shop WhatsApp Number:</string>
+    <string name="shop_phone_placeholder">e.g., 081234567890</string>
+    <string name="save_and_enter">SAVE &amp; ENTER</string>
+    <string name="shop_name_required">Shop name cannot be empty!</string>
+    <string name="hello_warrior">Hello, Business Owner! 💪</string>
+    <string name="ready_to_serve">Ready to serve customers today?</string>
+    <string name="enter_cashier">Enter Cashier Menu</string>
+    <string name="guide_help">Guide &amp; Help</string>
+    <string name="designed_by">Designed &amp; Developed by</string>
+    <string name="developer_name">CraftClarity Studio</string>
+    <string name="developer_email">voiceschedule.fdl@gmail.com</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="demo_reset_title">⚙️ Demo &amp; Reset Menu</string>
+    <string name="demo_reset_desc">Use the button below to reset the license status back to locked.</string>
+    <string name="reset_license">🔄 Reset License (Demo Mode)</string>
+    <string name="license_reset">License reset!</string>
+    <string name="close">Close</string>
+    <!-- === SHOP HEADER & LICENSE === -->
+    <string name="default_shop_name">My Shop</string>
+    <string name="printer_ready">Printer ready</string>
+    <string name="printer_not_connected">Printer not connected</string>
+
+    <string name="license_check">Check License</string>
+    <string name="license_status_title">License Status</string>
+    <string name="license_read_error">Unable to read license status right now.</string>
+
+    <string name="license_lifetime_badge">Lifetime</string>
+    <string name="license_lifetime_title">Active License: Lifetime</string>
+    <string name="license_lifetime_desc">Valid forever with no expiration date.</string>
+
+    <string name="license_active_badge">Active</string>
+    <string name="license_active_title">Active License</string>
+    <string name="license_active_desc_missing_expiry">Active status saved (expiration details not recorded yet).</string>
+
+    <string name="license_plan_1m_short">1M</string>
+    <string name="license_plan_6m_short">6M</string>
+    <string name="license_plan_1y_short">1Y</string>
+    <string name="license_plan_active_short">Active</string>
+
+    <string name="license_plan_1m">1 Month</string>
+    <string name="license_plan_6m">6 Months</string>
+    <string name="license_plan_1y">1 Year</string>
+    <string name="license_plan_active">Active Plan</string>
+
+    <string name="license_badge_today">%1$s • Today</string>
+    <string name="license_badge_days">%1$s • %2$d d</string>
+    <string name="license_active_detail">%1$d days left • Expires %2$s</string>
+
+    <string name="trial_badge">Trial • %1$d d</string>
+    <string name="trial_title">Trial Period</string>
+    <string name="trial_desc">%1$d days left. Activate before it expires to keep running.</string>
+
+    <string name="activation_required_badge">Needs Activation</string>
+    <string name="activation_expired_title">Trial / Plan Expired</string>
+    <string name="activation_expired_desc">Please enter an activation PIN to continue.</string>
+
+    <string name="device_id_format">Device ID: %1$s</string>
+    <string name="admin_wa_format">Admin WA: %1$s</string>
+    <string name="enter_activation_pin_hint">e.g., 1B-XXXXXX</string>
+    <string name="pin_empty_error">PIN cannot be empty</string>
+    <string name="pin_invalid_or_used">PIN is invalid or already used</string>
+    <string name="activation_success">Activation successful!</string>
+    <string name="activate_now_short">Activate Now</string>
+
+    <string name="send_wa_admin">Send WA Admin</string>
+    <string name="copy_id">Copy ID</string>
+    <string name="device_id_copied">Device ID copied</string>
+    <string name="wa_not_installed_with_id">ID copied (%1$s). WhatsApp is not installed.</string>
+    <string name="wa_activation_message">Hello Admin, I would like to activate / renew KasirWarungku.\n\nShop Name: %1$s\nDevice ID: %2$s\nCurrent Status: %3$s</string>
+    
+    <!-- === APP INFO === -->
+    <string name="app_name">Kasir Warungku</string>
+    <string name="app_title">Manage Inventory</string>
+    
+    <!-- === BARANG SCREEN (INVENTORY) === -->
+    <string name="search_hint">Search items...</string>
+    <string name="no_items">No items yet</string>
+    <string name="try_other_keyword">Try another keyword</string>
+    <string name="name">Name</string>
+    <string name="capital">Cost</string>
+    <string name="sell">Sell Price</string>
+    <string name="stock">Stock</string>
+    <string name="add_item">Add Item</string>
+    <string name="edit_item">Edit Item</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+    <string name="all_fields_required">All fields are required!</string>
+    <string name="item_added_success">Item added successfully!</string>
+    <string name="item_updated_success">Item updated successfully!</string>
+    <string name="item_deleted">Item deleted</string>
+    
+    <!-- === LABEL HARGA (CURRENCY) === -->
+    <string name="capital_label">Cost</string>
+    <string name="sell_label">Sell</string>
+    <string name="stock_label">Stock</string>
+    <string name="total_label">Total</string>
+    <string name="change_label">Change</string>
+    <string name="cash_received_label">Cash Received</string>
+    <string name="remaining_label">Remaining</string>
+    <string name="paid_label">Paid</string>
+    <string name="unpaid_label">Unpaid</string>
+    
+    <!-- === IMPORT DATA === -->
+    <string name="import_data">Import Data</string>
+    <string name="import_preview_title">Import Preview</string>
+    <string name="import_paste_hint">Paste data (Name, Cost, Sell, Stock)</string>
+    <string name="process_data">Process Data</string>
+    <string name="remove_unwanted_items">Remove unwanted items:</string>
+    <string name="import_x_items">Import</string>
+    <string name="new_item">New Item</string>
+    <string name="update_replace_stock">Update (Replace Stock)</string>
+    <string name="import_format_error">Wrong format or empty data</string>
+    <string name="import_success_msg">✅ Import successful: %1$d items</string>
+    <string name="import_warning_msg">Warning (Cost &gt; Sell): %1$d</string>
+    
+    <!-- === ADMIN & LICENSE === -->
+    <string name="wrong_pin">Wrong PIN!</string>
+    <string name="setup_reset">Setup reset!</string>
+    <string name="factory_reset">Data deleted &amp; backup offered!</string>
+    <string name="license_activated">License Activated!</string>
+    <string name="license_deactivated">License Deactivated!</string>
+    <string name="admin_access">🔒 Administrator Access</string>
+    <string name="enter_pin">Enter Admin PIN:</string>
+    <string name="pin">PIN</string>
+    <string name="login">Login</string>
+    <string name="admin_panel">Admin Panel</string>
+    <string name="choose_action">Choose action:</string>
+    <string name="reset_welcome">🔄 Reset Welcome Screen</string>
+    <string name="factory_reset_data">🗑️ Factory Reset Data</string>
+    <string name="toggle_license">Toggle License</string>
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    
+    <!-- === KASBON SCREEN (DEBT/CREDIT) === -->
+    <string name="kasbon_list">Debt / Credit List</string>
+    <string name="total_unpaid">Total Unpaid</string>
+    <string name="add_new_kasbon">+ Add New Debt</string>
+    <string name="no_kasbon_records">No debt records yet.</string>
+    <string name="paid">PAID</string>
+    <string name="unpaid">UNPAID</string>
+    <string name="number">Number</string>
+    <string name="total">Total</string>
+    <string name="remaining">Remaining</string>
+    <string name="description">Description</string>
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="share_wa">Share WA</string>
+    <string name="pay_off">✓ Pay Off</string>
+    <string name="add_new_kasbon_dialog">Add New Debt</string>
+    <string name="buyer_name">Buyer Name</string>
+    <string name="buyer_phone">Buyer Phone Number (optional)</string>
+    <string name="kasbon_search_hint">Search debt...</string>
+    <string name="bon_amount">Debt Amount</string>
+    <string name="kasbon_payment_reminder">PAYMENT REMINDER</string>
+    <string name="kasbon_detail">Here are your debt details:</string>
+    <string name="kasbon_please_pay">Please settle your payment as soon as possible.</string>
+    <string name="kasbon_thank_you">Thank you!</string>
+    <string name="kasbon_contact">Contact</string>
+    
+    <!-- === LAPORAN SCREEN (REPORTS) === -->
+    <string name="laporan_penjualan">Sales Report</string>
+    <string name="export">Export</string>
+    <string name="semua">All</string>
+    <string name="hari_ini">Today</string>
+    <string name="bulan_ini">This Month</string>
+    <string name="total_pendapatan">Total Revenue</string>
+    <string name="total_transaksi">Total Transactions</string>
+    <string name="produk_terlaris">Best Selling Products</string>
+    <string name="riwayat_transaksi">Transaction History</string>
+    <string name="belum_ada_transaksi">No transactions in this period.</string>
+    
+    <!-- === BELANJA SCREEN (RESTOCK/SHOPPING) === -->
+    <string name="rencana_belanja">Restock Plan (Shopping List)</string>
+    <string name="barang_stok_menipis">Low Stock Items</string>
+    <string name="tambah_barang">Add Restock Item</string>
+    <string name="edit_barang">Edit Item</string>
+    <string name="nama_barang">Item Name</string>
+    <string name="jumlah_porsi">Quantity/Portion</string>
+    <string name="masukkan">➕ Add</string>
+    <string name="daftar_belanjaan">Shopping List</string>
+    <string name="belum_ada_barang">No items in the shopping list yet.</string>
+    <string name="kirim_wa">Send WA</string>
+    <string name="batal">Cancel</string>
+    <string name="item">item(s)</string>
+    <string name="pilih_aksi">Choose action:</string>
+    
+    <!-- === KASIR TAB (CASHIER) === -->
+    <string name="cashier_item_name">Item Name</string>
+    <string name="cashier_sell_price">Sell Price</string>
+    <string name="cashier_quantity">Qty:</string>
+    <string name="cashier_add_to_receipt">Add to Receipt</string>
+    <string name="cashier_empty_receipt">No items in receipt yet</string>
+    <string name="cashier_total">Total:</string>
+    <string name="cashier_cash_received">Cash Received</string>
+    <string name="cashier_quick_10k">10k</string>
+    <string name="cashier_quick_20k">20k</string>
+    <string name="cashier_quick_50k">50k</string>
+    <string name="cashier_quick_100k">100k</string>
+    <string name="cashier_print">Print</string>
+    <string name="cashier_pay">Pay</string>
+    <string name="cashier_empty_receipt_error">Receipt is empty!</string>
+    <string name="cashier_empty_cart_error">Cart is empty!</string>
+    <string name="cashier_insufficient_cash">Insufficient cash!</string>
+    <string name="cashier_select_printer">Select Bluetooth Printer</string>
+    <string name="cashier_no_paired_devices">No paired devices.</string>
+    <string name="cashier_connected">Connected: %1$s</string>
+    <string name="cashier_connect_failed">Connection failed</string>
+    <string name="cashier_disconnected">Disconnected</string>
+    <string name="cashier_welcome">* WELCOME *</string>
+    <string name="cashier_happy_shopping">HAPPY SHOPPING</string>
+    <string name="cashier_receipt_total">Total Purchase</string>
+    <string name="cashier_receipt_cash">Cash Paid</string>
+    <string name="cashier_receipt_change">Change</string>
+    <string name="cashier_thank_you">* THANK YOU *</string>
+    <string name="cashier_visit_again">Don\'t Forget to Shop Again!</string>
+    <string name="cashier_yes_print">Yes, Print</string>
+    <string name="cashier_cancel">Cancel</string>
+    <string name="cashier_update_price_title">Update Item Price?</string>
+    <string name="cashier_new_prices_found">Found %1$d items with new prices:</string>
+    <string name="cashier_update_price_prompt">Do you want to update the prices in the database?</string>
+    <string name="cashier_yes_update">Yes, Update</string>
+    <string name="cashier_no">No</string>
+    <string name="cashier_transaction_success">Transaction Successful!</string>
+    <string name="cashier_transaction_price_updated">Transaction &amp; Prices Updated Successfully!</string>
+    <string name="cashier_name_required">Item name is required!</string>
+    <string name="cashier_price_invalid">Sell price must be greater than 0!</string>
+    <string name="cashier_printer_auto_connected">Printer auto-connected!</string>
+    
+    <!-- === HEADER & BANNER === -->
+    <string name="today_label">Today</string>
+    <string name="low_stock_title">⚠️ Low Stock</string>
+    <string name="low_stock_message">%1$d items need restock</string>
+    <string name="today_sales_title">💰 Today\'s Sales</string>
+    <string name="today_sales_message">%1$s (%2$d transactions)</string>
+    <string name="total_debt_title">📒 Total Debt</string>
+    <string name="total_debt_message">%1$s (%2$d debts)</string>
+    <string name="shopping_list_title">📝 Shopping List</string>
+    <string name="shopping_list_message">%1$d items need to be bought</string>
+    <string name="no_low_stock">✅ All items available</string>
+    <string name="no_transactions">No transactions today</string>
+    <string name="no_debt">✅ No debts</string>
+    <string name="no_shopping_list">✅ Shopping list is empty</string>
+    
+    <!-- === AKTIVASI SCREEN (ACTIVATION) === -->
+    <string name="premium_locked_title">🔒 Premium Features Locked</string>
+    <string name="premium_locked_message">Debt, Reports, and Restock Plan require license activation for shop: %1$s</string>
+    <string name="device_id_label">Your Device ID:</string>
+    <string name="enter_activation_pin">Enter Activation PIN</string>
+    <string name="activate_now">Activate Now</string>
+    <string name="request_pin">💬 Request PIN via WhatsApp</string>
+    <string name="pin_incorrect">Incorrect PIN! Please enter the correct PIN.</string>
+    <string name="trial_active_message">⏳ Free trial: %1$d days remaining</string>
+    <string name="trial_expired_message">⚠️ Free trial has expired. Please activate.</string>
+    <string name="copied_to_clipboard">Device ID copied to clipboard!</string>
+    
+    <!-- === BOTTOM NAVIGATION === -->
+    <string name="nav_kasir">Cashier</string>
+    <string name="nav_barang">Items</string>
+    <string name="nav_kasbon">Debts</string>
+    <string name="nav_laporan">Reports</string>
+    <string name="nav_belanja">Restock</string>
+    
+    <string name="kasbon_name_total_required">Name and Total are required!</string>
+    <string name="kasbon_total_must_be_positive">Total must be greater than 0!</string>
+    <string name="kasbon_add_success">Debt added successfully!</string>
+    <string name="kasbon_update_success">Debt updated successfully!</string>
+    <string name="kasbon_lunas_success">Debt paid off!</string>
+    <string name="kasbon_delete_success">Debt deleted!</string>
+    <string name="kasbon_failed">Failed</string>
+    <string name="edit_kasbon">Edit Debt</string>
+    
+    <!-- === BELANJA SCREEN (NEW) === -->
+    <string name="belanja_fields_required">Name and Quantity are required!</string>
+    <string name="belanja_added_success">Item added to shopping list!</string>
+    <string name="belanja_empty_share">Shopping list is empty!</string>
+    <string name="belanja_auto_added">added automatically from low stock</string>
+    <string name="belanja_deleted">Item removed from list</string>
+    <string name="belanja_need_restock">items need restock</string>
+    <string name="belanja_add_all">Add All</string>
+    
+    <!-- === PERMISSION DIALOG === -->
+    <string name="permission_location_title">Permission Required</string>
+    <string name="permission_location_message">The app needs location permission to:\n\n🖨️ Detect Bluetooth printer (print receipt)\n📡 Find nearby devices\n\nWe do NOT track or store your location. This is only for the print feature.</string>
+    <string name="permission_allow">Got it, Allow</string>
+    <string name="permission_later">Maybe Later</string>
+    <string name="permission_warning">Print feature may not work without this permission</string>
+        <!-- === BOTTOM NAVIGATION TABS === -->
+    <string name="tab_cashier">Cashier</string>
+    <string name="tab_items">Items</string>
+    <string name="tab_debt">Debt</string>
+    <string name="tab_reports">Reports</string>
+    <string name="tab_shopping">Shopping</string>
+    
+    <string name="yes_print">Yes, Print</string>
+    <string name="save_as_debt">Save Debt</string>
+    
+    <string name="dp_optional">Down Payment (DP, optional)</string>
+<string name="remaining_amount">Remaining: %1$s</string>
+<string name="customer_name_required">Customer name is required</string>
+
+    <!-- res/values/strings.xml -->
+<string name="debt_saved_toast">Debt saved</string>
+<string name="debt_dialog_title">Save as Debt</string>
+<string name="customer_name_label">Customer Name</string>
+   
+        <string name="wa_receipt_total">Total</string>
+    <string name="wa_receipt_paid">Paid</string>
+    <string name="wa_receipt_change">Change</string>
+    <string name="wa_receipt_thanks">Thank you for your visit!</string>
+    
+        <string name="belanja_low_stock_qty">Remaining: %1$d (Restock needed)</string>
+    <string name="belanja_all_low_stock_exists">All low-stock items are already in the list</string>
+    <string name="belanja_error_format">Error: %1$s</string>
+    <string name="belanja_wa_shop_origin">Shop</string>
+    <string name="belanja_wa_phone">WA</string>
+    <string name="belanja_wa_item_list">Items</string>
+    <string name="belanja_wa_closing">Please prepare them, thank you!</string>
+    <string name="belanja_wa_not_installed">WhatsApp is not installed</string>
+    <string name="belanja_qty_label">Qty: %1$s</string>
+    <string name="belanja_saved_numbers">Saved numbers:</string>
+    <string name="belanja_open_wa_pick_contact">Open WhatsApp (Choose Contact)</string>
+    <string name="belanja_share_other_app">Share to Other Apps</string>
+
+    <string name="report_period_label">Period</string>
+<string name="report_detail_label">Details</string>
+    <string name="printer_print_success">Printed successfully!</string>
+
+
+</resources>
