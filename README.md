@@ -25,3 +25,32 @@ langganan, tanpa komputer.
 | Bahasa | Kotlin |
 
 ## 🔧 Build dari Source
+---
+
+# 🛒 Kasir Warungku (English)
+
+A lightweight Point of Sale (POS) app for small shops, stalls, and
+micro businesses. Runs offline on Android — no ads, no subscription,
+no computer needed.
+
+## ✨ Features
+- Fast checkout: total & change calculated automatically
+- Manage products, selling price, and stock
+- Transaction history & daily sales report
+- Print receipts via Bluetooth thermal printer
+- Share transactions to WhatsApp
+- Customizable store name / identity
+- 100% offline, data stored locally on your device
+- Multi-language (ID / EN)
+
+## 📦 Build Info
+| Item | Value |
+|---|---|
+| Package | `com.fdl.kasirwarungku` |
+| Version | 1.1 (versionCode 2) |
+| minSdk | 24 (Android 7.0) |
+| targetSdk | 35 |
+| UI | Jetpack Compose + Material 3 |
+| Language | Kotlin |
+
+## 🔧 Build from Source
