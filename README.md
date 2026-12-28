@@ -4,7 +4,7 @@ Aplikasi kasir (Point of Sale) ringan untuk warung, toko kelontong,
 dan usaha kecil. Berjalan offline di Android — tanpa iklan, tanpa
 langganan, tanpa komputer.
 
-## ✨ Fitur
+##  Fitur
 - Kasir cepat: total & kembalian dihitung otomatis
 - Kelola produk, harga jual, dan stok
 - Riwayat transaksi & laporan penjualan harian
@@ -14,7 +14,7 @@ langganan, tanpa komputer.
 - Berjalan 100% offline, data tersimpan lokal di HP
 - Multi-bahasa (ID / EN)
 
-## 📦 Info Build
+## Info Build
 | Item | Nilai |
 |---|---|
 | Package | `com.fdl.kasirwarungku` |
